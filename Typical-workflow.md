@@ -42,3 +42,13 @@ BODY, select form-data
 ![img](https://i.imgur.com/L5EfboG.png)
 
 Names in key will be used in your view to retrieve each option.
+
+## Check inside django admin
+
+Add in your project [admin.py](https://github.com/data-me/api/blob/master/mysite/datame/admin.py) the next line related to the model you would like to view from the django admin panel.
+
+Don't forget to import your models `from .models import Offer_model`
+
+> admin.site.register(Offer_model)
+
+Create a superuser account and then you will have it available inside `http://localhost:8000/admin/`
