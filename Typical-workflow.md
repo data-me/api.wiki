@@ -2,7 +2,7 @@
 
 If you want to create a new piece of the system, first of all I would create the new API endpoint which you will be using, inside the [urls.py](https://github.com/data-me/api/blob/master/mysite/mysite/urls.py) file.
 
-Bill is the name of the view which will take care of that url path.
+`Bill` is the name of the view which will take care of that url path.
 `name='bill'` is related to some use inside html templates, I read it is a good practise so that's why. [link](https://stackoverflow.com/questions/12818377/django-name-parameter-in-urlpatterns)
 ```
 path('api/v1/bill/', Bill ,name='bill')
