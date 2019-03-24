@@ -40,3 +40,52 @@ What you'll receive:
   "saludo": "Hola, <<Username>>"
 }
 ```
+## Create contract POST `/api/v1/contract/`
+
+```
+{
+  "title": TEXT("test title"),
+  "description": TEXT("test description"),
+  "price_offered": FLOAT(1500.99),
+  "currency": CHOICE('0'->EUROS, '1'->DOLLARS, '2'->POUNDS),
+  "limit_time": DATETIME(7 attributes are being sent, https://docs.python.org/3/library/datetime.html, Attributes: year, month, day, hour, minute, second, microsecond), (2019,10,30,10,40,0,0)
+}
+``````
+
+## Create contract POST `/api/v1/contract/`
+
+Siendo dataScientist y offer las IDs
+
+```
+{
+limit_date:2018,12,03,23,02,02,12
+accepted_ds:True
+accepted_company:True
+expiration:30
+dataScientist:1
+offer:1
+}
+```
+
+What you'll receive:
+```
+ {"message": "Successfully created new contract"}
+
+```
+
+## list apply GET `/api/v1/apply/`
+Para los filtros PE, AC,RE
+
+```
+{
+userId:2
+filtro:PE
+}
+```
+
+What you'll receive:
+```
+"[{\"model\": \"datame.apply\", \"pk\": 1, \"fields\": {\"title\": \"Apply1\", \"description\": \"apply1\", \"date\": \"2019-03-24T16:10:43Z\", \"status\": \"PE\", \"dataScientist\": 1, \"offer\": 1}}, {\"model\": \"datame.apply\", \"pk\": 4, \"fields\": {\"title\": \"Apply3\", \"description\": \"Apply3\", \"date\": \"2019-03-24T16:34:06Z\", \"status\": \"PE\", \"dataScientist\": 1, \"offer\": 1}}]"
+
+```
+
