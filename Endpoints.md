@@ -14,18 +14,6 @@ What you'll receive:
 }
 ```
 
-## Create offer POST `/api/v1/offer/`
-
-```
-{
-  "title": TEXT("test title"),
-  "description": TEXT("test description"),
-  "price_offered": FLOAT(1500.99),
-  "currency": CHOICE('0'->EUROS, '1'->DOLLARS, '2'->POUNDS),
-  "limit_time": DATETIME(7 attributes are being sent, https://docs.python.org/3/library/datetime.html, Attributes: year, month, day, hour, minute, second, microsecond), (2019,10,30,10,40,0,0)
-}
-```
-
 ## Hello World GET `/api/v1/helloworld`
 Headers:
 ```
@@ -95,4 +83,16 @@ What you'll receive:
 ```
 "[{\"model\": \"datame.offer\", \"pk\": 1, \"fields\": {\"title\": \"offer1\", \"description\": \"offer1\", \"price_offered\": 300.0, \"currency\": \"0\", \"creation_date\": \"2019-03-24T17:42:05.983Z\", \"limit_time\": \"2019-03-27T17:42:02Z\"}}]"
 
+```
+
+## Create offer POST `/api/v1/offer/`
+
+```
+{
+  "title": TEXT("test title"),
+  "description": TEXT("test description"),
+  "price_offered": FLOAT(1500.99),
+  "currency": CHOICE('0'->EUROS, '1'->DOLLARS, '2'->POUNDS),
+  "limit_time": DATETIME(7 attributes are being sent, https://docs.python.org/3/library/datetime.html, Attributes: year, month, day, hour, minute, second, microsecond), (2019,10,30,10,40,0,0)
+}
 ```
