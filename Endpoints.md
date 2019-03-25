@@ -96,3 +96,19 @@ What you'll receive:
   "limit_time": DATETIME(7 attributes are being sent, https://docs.python.org/3/library/datetime.html, Attributes: year, month, day, hour, minute, second, microsecond), (2019,10,30,10,40,0,0)
 }
 ```
+## ver mi CV GET `/api/v1/cv/`
+Lo que devuelve es la lista de items completa del CV
+
+```
+{
+userId:2
+}
+```
+
+What you'll receive:
+```
+[
+    "[{\"model\": \"datame.item\", \"pk\": 2, \"fields\": {\"name\": \"item 2\", \"section\": 1, \"description\": \"item 2 description\", \"entity\": \"entity test\", \"date_start\": \"2018-03-25T11:15:17Z\", \"date_finish\": null}}, {\"model\": \"datame.item\", \"pk\": 1, \"fields\": {\"name\": \"item 1\", \"section\": 1, \"description\": \"item 1 description\", \"entity\": \"entity test\", \"date_start\": \"2018-03-05T23:00:41Z\", \"date_finish\": null}}]"
+]
+
+```
