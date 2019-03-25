@@ -73,7 +73,17 @@ filtro:PE
 
 What you'll receive:
 ```
-"[{\"model\": \"datame.apply\", \"pk\": 1, \"fields\": {\"title\": \"Apply1\", \"description\": \"apply1\", \"date\": \"2019-03-24T16:10:43Z\", \"status\": \"PE\", \"dataScientist\": 1, \"offer\": 1}}, {\"model\": \"datame.apply\", \"pk\": 4, \"fields\": {\"title\": \"Apply3\", \"description\": \"Apply3\", \"date\": \"2019-03-24T16:34:06Z\", \"status\": \"PE\", \"dataScientist\": 1, \"offer\": 1}}]"
+[
+    {
+        "id": 1,
+        "title": "apply1",
+        "description": "wdwd",
+        "date": "2019-03-24T23:21:14Z",
+        "status": "PE",
+        "dataScientist_id": 1,
+        "offer_id": 1
+    }
+]
 
 ```
 ## list offer GET `/api/v1/offer/`
@@ -81,7 +91,17 @@ No necesita parámetros, tan solo petición GET a la url
 
 What you'll receive:
 ```
-"[{\"model\": \"datame.offer\", \"pk\": 1, \"fields\": {\"title\": \"offer1\", \"description\": \"offer1\", \"price_offered\": 300.0, \"currency\": \"0\", \"creation_date\": \"2019-03-24T17:42:05.983Z\", \"limit_time\": \"2019-03-27T17:42:02Z\"}}]"
+[
+    {
+        "id": 1,
+        "title": "offer1",
+        "description": "offer1",
+        "price_offered": 300,
+        "currency": "0",
+        "creation_date": "2019-03-24T17:42:05.983Z",
+        "limit_time": "2019-03-27T17:42:02Z"
+    }
+]
 
 ```
 
