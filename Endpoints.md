@@ -180,3 +180,23 @@ What you will recieve:
     "message": "Successfully created new section"
 }
 ```
+
+## Creating a Message POST 'api/v1/message/'
+
+You write the title and body of the message and the id of the user you want to send it to.
+
+```
+{
+  "title": TEXT("asunto test")
+  "body": TEXT("increible mensaje")
+  "receiverId": 3         
+}
+```
+
+What you will recieve:
+
+```
+{
+    "message": "Successfully created new message"
+}
+```
