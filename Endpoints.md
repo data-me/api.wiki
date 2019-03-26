@@ -162,3 +162,21 @@ What you will recieve:
     "message": "Successfully created new curriculum"
 }
 ```
+
+## Creating a Section of a CV POST 'api/v1/section/'
+
+You will need to pass a field as shown below. The petition will create a section on the curriculum of the user that it is currently logged in, if it has one.
+
+```
+{
+  "name": TEXT("Sample")
+}
+```
+
+What you will recieve:
+
+```
+{
+    "message": "Successfully created new section"
+}
+```
