@@ -210,10 +210,10 @@ What you will recieve:
 
 ```
 {
-        "id": 1,
-        "receiver_id": 3,
-        "sender_id": 2,
-        "title": "asunto test",
+        "id": 1,                                 #id of the message
+        "receiver_id": 3,                        #id of de receiver user
+        "sender_id": 2,                          #id of the sender user
+        "title": "asunto test",                  
         "body": "increible mensaje",
         "moment": "2019-03-26T21:57:23.891Z"
 }
