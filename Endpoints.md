@@ -200,3 +200,21 @@ What you will recieve:
     "message": "Successfully created new message"
 }
 ```
+
+## List messages received GET `api/v1/message/`
+
+You only need to add the token of the logged user in the header
+
+
+What you will recieve:
+
+```
+{
+        "id": 1,
+        "receiver_id": 3,
+        "sender_id": 2,
+        "title": "asunto test",
+        "body": "increible mensaje",
+        "moment": "2019-03-26T21:57:23.891Z"
+}
+```
