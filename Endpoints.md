@@ -183,7 +183,7 @@ What you will recieve:
 
 ## Creating a Message POST 'api/v1/message/'
 
-You write the title and body of the message and the id of the user you want to send it to.
+You write the title and body of the message and the id of the user you want to send it to. It is necessary to add in the header the token of the user you are logged in.
 
 ```
 {
