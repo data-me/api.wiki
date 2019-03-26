@@ -152,7 +152,7 @@ What you'll receive:
 }
 ```
 
-## Creating a CV POST 'api/v1/cv/'
+## Creating a CV POST `api/v1/cv/`
 There is no need to pass data, this petition will create a CV for the user that is logged at the moment the request is sent.
 
 What you will recieve:
@@ -163,7 +163,7 @@ What you will recieve:
 }
 ```
 
-## Creating a Section of a CV POST 'api/v1/section/'
+## Creating a Section of a CV POST `api/v1/section/`
 
 You will need to pass a field as shown below. The petition will create a section on the curriculum of the user that it is currently logged in, if it has one.
 
@@ -181,7 +181,7 @@ What you will recieve:
 }
 ```
 
-## Creating a Message POST 'api/v1/message/'
+## Creating a Message POST `api/v1/message/`
 
 You write the title and body of the message and the id of the user you want to send it to. It is necessary to add in the header the token of the user you are logged in.
 
