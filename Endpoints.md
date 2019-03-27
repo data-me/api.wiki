@@ -259,7 +259,31 @@ What you will recieve:
 
 ```
 {
-    "message": "Successfully created new message"
+    "message": "Successfully created new item"
+}
+```
+
+## Updating an Item POST `api/v1/item`
+
+```
+{
+  "itemid": INTEGER()("1")
+  "name": TEXT("Sample name")
+  "secid": INTEGER()("1")
+  "description": TEXT("Sample description")
+  "entity": TEXT("Sample entity")
+  "datestart":  DATETIME()("2019-11-12 23:58")
+  "datefinish":  DATETIME()("2019-11-13 00:00")
+}
+```
+
+Note that 'datefinish' is completely optional. However, it must be a date after 'datestart'
+
+What you will recieve:
+
+```
+{
+    "message": "Successfully edited item"
 }
 ```
 
