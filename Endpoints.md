@@ -55,6 +55,26 @@ What you'll receive:
 ]
 
 ```
+
+## create apply POST `/api/v1/apply`
+
+```
+{
+title:Titulo
+description:description
+offerId:1
+}
+```
+
+What you'll receive:
+```
+{
+    "message": "Successfully created new apply"
+}
+
+```
+
+
 ## list offer GET `/api/v1/offer`
 No necesita parámetros, tan solo petición GET a la url
 
