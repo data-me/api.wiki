@@ -165,6 +165,50 @@ What you'll receive:
 
 ```
 
+## ver tu perfil siendo una Company GET `/api/v1/company`
+No requiere parámetros ya que se obtiene del usuario loggeado 
+
+
+What you'll receive:
+```
+[
+    {
+        "id": 1,
+        "user_id": 3,
+        "name": "Company 1 Name",
+        "description": "Company 1 Description",
+        "nif": "44064406T",
+        "logo": "https://logo.png"
+    }
+]
+
+
+```
+
+## ver el perfil de una Company (siendo DataScientist) GET `/api/v1/company`
+
+```
+{
+companyId:3
+}
+```
+
+What you'll receive:
+```
+[
+    {
+        "id": 1,
+        "user_id": 3,
+        "name": "Company 1 Name",
+        "description": "Company 1 Description",
+        "nif": "44064406T",
+        "logo": "https://logo.png"
+    }
+]
+
+
+```
+
 ## Creating a CV POST `api/v1/cv`
 There is no need to pass data, this petition will create a CV for the user that is logged at the moment the request is sent.
 
