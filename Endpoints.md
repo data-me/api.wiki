@@ -40,27 +40,6 @@ What you'll receive:
 }
 ``````
 
-## Create contract POST `/api/v1/contract`
-
-Siendo dataScientist y offer las IDs
-
-```
-{
-limit_date:2018,12,03,23,02,02,12
-accepted_ds:True
-accepted_company:True
-expiration:30
-dataScientist:1
-offer:1
-}
-```
-
-What you'll receive:
-```
- {"message": "Successfully created new contract"}
-
-```
-
 ## list apply GET `/api/v1/apply`
 Para los filtros PE, AC,RE
 
