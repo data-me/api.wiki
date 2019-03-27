@@ -63,10 +63,10 @@ What you'll receive:
 
 ## list apply GET `/api/v1/apply/`
 Para los filtros PE, AC,RE
-Los usuarios que acceden deben estar en uno de los grupos Company o DataScientist
 
 ```
 {
+userId:2
 filtro:PE
 }
 ```
@@ -116,22 +116,35 @@ What you'll receive:
   "limit_time": DATETIME(7 attributes are being sent, https://docs.python.org/3/library/datetime.html, Attributes: year, month, day, hour, minute, second, microsecond), (2019,10,30,10,40,0,0)
 }
 ```
-## ver mi CV GET `/api/v1/cv/`
-Lo que devuelve es la lista de items completa del CV
+## ver mi CV GET `/api/v1/cv`
+Lo que devuelve es la lista de items completa del CV. No necesita parametro ya que se hace desde el usuario logeado.
+
+What you'll receive:
+```
+[
+    "[{\"model\": \"datame.item\", \"pk\": 1, \"fields\": {\"name\": \"Item 1 Name\", \"section\": 1, \"description\": \"Item 1 description\", \"entity\": \"entity test\", \"date_start\": \"2018-03-27T09:54:52Z\", \"date_finish\": null}}]",
+    "[{\"model\": \"datame.item\", \"pk\": 2, \"fields\": {\"name\": \"Item 2 Name\", \"section\": 2, \"description\": \"item 2 description\", \"entity\": \"entity test\", \"date_start\": \"2018-03-27T09:55:15Z\", \"date_finish\": null}}]"
+]
+
+```
+## ver CV de otro GET `/api/v1/cv`
+Lo que devuelve es la lista de items completa del CV. Se le pasa el userId del DataScientist del que se quiere ver el CV
 
 ```
 {
-userId:2
+dataScientistId:2
 }
 ```
 
 What you'll receive:
 ```
 [
-    "[{\"model\": \"datame.item\", \"pk\": 2, \"fields\": {\"name\": \"item 2\", \"section\": 1, \"description\": \"item 2 description\", \"entity\": \"entity test\", \"date_start\": \"2018-03-25T11:15:17Z\", \"date_finish\": null}}, {\"model\": \"datame.item\", \"pk\": 1, \"fields\": {\"name\": \"item 1\", \"section\": 1, \"description\": \"item 1 description\", \"entity\": \"entity test\", \"date_start\": \"2018-03-05T23:00:41Z\", \"date_finish\": null}}]"
+    "[{\"model\": \"datame.item\", \"pk\": 1, \"fields\": {\"name\": \"Item 1 Name\", \"section\": 1, \"description\": \"Item 1 description\", \"entity\": \"entity test\", \"date_start\": \"2018-03-27T09:54:52Z\", \"date_finish\": null}}]",
+    "[{\"model\": \"datame.item\", \"pk\": 2, \"fields\": {\"name\": \"Item 2 Name\", \"section\": 2, \"description\": \"item 2 description\", \"entity\": \"entity test\", \"date_start\": \"2018-03-27T09:55:15Z\", \"date_finish\": null}}]"
 ]
 
 ```
+
 
 ## CREATE bill POST `/api/v1/bill/`
 ```
