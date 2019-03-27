@@ -75,6 +75,36 @@ What you'll receive:
 ```
 
 
+
+## Accept apply POST `api/v1/accept/`
+
+```
+{
+idApply:1
+}
+```
+
+What you'll receive:
+```
+{
+    "id": 2,
+    "title": "apply2",
+    "description": "apply of data2",
+    "date": "2019-03-28T10:54:50Z",
+    "status": "AC",
+    "dataScientist": 2,
+    "offer": 1
+}
+
+```
+Si incumple alguna restricción, estos son las posibles respuestas:
+
+`{"message":"Offer has been already accepted"}`
+
+`{"message":"The company doesnt own the offer"}`
+
+`{"message":"Only companies can update an apply"}`
+
 ## list offer GET `/api/v1/offer`
 No necesita parámetros, tan solo petición GET a la url
 
