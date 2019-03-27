@@ -230,6 +230,8 @@ You will need to pass a field as shown below. The petition will create a section
 }
 ```
 
+Note that the 'name' value must be a Section name created by an administrator.
+
 What you will recieve:
 
 ```
