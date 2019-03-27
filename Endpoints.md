@@ -245,6 +245,7 @@ What you will recieve:
 ```
 {
   "name": TEXT("Sample name")
+  "secid": INTEGER()("1")
   "description": TEXT("Sample description")
   "entity": TEXT("Sample entity")
   "datestart":  DATETIME()("2019-11-12 23:58")
