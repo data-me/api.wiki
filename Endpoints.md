@@ -63,10 +63,10 @@ What you'll receive:
 
 ## list apply GET `/api/v1/apply/`
 Para los filtros PE, AC,RE
+Los usuarios que acceden deben estar en uno de los grupos Company o DataScientist
 
 ```
 {
-userId:2
 filtro:PE
 }
 ```
