@@ -240,6 +240,28 @@ What you will recieve:
 }
 ```
 
+## Creating an Item POST `api/v1/item`
+
+```
+{
+  "name": TEXT("Sample name")
+  "description": TEXT("Sample description")
+  "entity": TEXT("Sample entity")
+  "datestart":  DATETIME()("2019-11-12 23:58")
+  "datefinish":  DATETIME()("2019-11-13 00:00")
+}
+```
+
+Note that 'datefinish' is completely optional. However, it must be a date after 'datestart'
+
+What you will recieve:
+
+```
+{
+    "message": "Successfully created new message"
+}
+```
+
 ## Creating a Message POST `api/v1/message`
 
 You write the title and body of the message and the id of the user you want to send it to. It is necessary to add in the header the token of the user you are logged in.
