@@ -112,26 +112,7 @@ What you'll receive:
     "[{\"model\": \"datame.item\", \"pk\": 2, \"fields\": {\"name\": \"Item 2 Name\", \"section\": 2, \"description\": \"item 2 description\", \"entity\": \"entity test\", \"date_start\": \"2018-03-27T09:55:15Z\", \"date_finish\": null}}]"
 ]
 
-```
 
-
-## CREATE bill POST `/api/v1/bill`
-```
-{
-  "quantity": FLOAT(1500.99),
-  "tax": FLOAT(200.99),
-  "total": FLOAT(1500.99),
-  "status": CHOICE('PE'->PENDING, 'AC'->ACCEPTED, 'RE'->REJECTED),
-  "contract": 1
-}
-```
-
-What you'll receive:
-
-```
-{
-    "message": "Successfully created new bill"
-}
 ```
 
 ## Creating a CV POST `api/v1/cv`
