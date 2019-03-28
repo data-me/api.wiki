@@ -4,8 +4,10 @@
 
 `CREATE DATABASE datame;`
 
-`python mysite/manage.py migrate datame`
+`python mysite/manage.py makemigrations`
 
-`python mysite/manage.py migrate createsuperuser`
+`python mysite/manage.py migrate`
+
+`python mysite/manage.py createsuperuser`
 
 Keep in mind that your "datameuser" is kept and is not required to fix it.
